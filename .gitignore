@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+
+# Originales pesados: solo se usan en local para generar ./assets
+raw_videos/
+raw_audio/
+references/
+scripts/.cache/
+__pycache__/
+/assets/funda-yoshi.png
+/assets/badbunny.jpeg
+/assets/theweekend.jpeg
+/ferro.jpg
+
+# Notas internas: cuentan todos los regalos y el repositorio es público
+/claude.md
+/.claude/
