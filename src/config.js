@@ -93,7 +93,7 @@ export const ELLA = { peinado: 'suelto' };
 // Todos los conciertos usan el mismo marco, del mismo tamaño; `foco` dice qué parte de cada foto queda a la vista.
 export const FOTOS = [
   { fotos: [{ archivo: 'bad-bunny.jpg', foco: '42% 50%' }, { archivo: 'bad-bunny2.jpeg', foco: '30% 50%' }, { archivo: 'bad-bunny3.jpeg', foco: '50% 52%' }],
-    titulo: 'Bad Bunny', lugar: 'Madrid, 16.06.2026', texto: '2 sin dinero, pero felices escuchando KLOuFRENS', baile: 'bachata', musica: 'bad-bunny', acento: '#FFB43A', frase: 'Para esta tengo un bailecito preparado.' },
+    titulo: 'Bad Bunny', lugar: 'Madrid, 14.06.2026', texto: '2 sin dinero, pero felices escuchando KLOuFRENS', baile: 'bachata', musica: 'bad-bunny', acento: '#FFB43A', frase: 'Para esta tengo un bailecito preparado.' },
   { fotos: [{ archivo: 'the-weeknd.jpg', foco: '95% 50%' }, { archivo: 'the.weekend3.jpeg', foco: '95% 50%' }, { archivo: 'the-weekend4.jpeg', foco: '95% 50%' }, { archivo: 'the-weekend2.jpeg', foco: '80% 50%' }],
     titulo: 'The Weeknd', lugar: 'Madrid, 29.08.2026', texto: 'Pensar que todo parte del epicentro...', baile: 'nocturno', musica: 'the-weeknd', acento: '#8F7BFF', frase: 'Aquí yo miraba hacia otro lado, lo juro.' },
 ];
@@ -110,7 +110,7 @@ export const CARTA = {
   ],
   // Debajo del nombre se escribe sola la firma de verdad (assets/firma.webp, sale de scripts/prepare_firma.py)
   despedida: 'Att.', nombre: 'Yostkii',
-  fecha: '16.06.2026', // la nuestra, bajo un corazón que se dibuja solo al terminar la firma
+  fecha: '14.06.2026', // la nuestra, bajo un corazón que se dibuja solo al terminar la firma
   posdata: { boton: 'Hay una posdata', etiqueta: 'Próximo planazo', nombre: 'Dellafuente', enParticulas: 'Della\nfuente', portada: 'dellafuente-portada', pie: 'Movistar Arena, Madrid — Septiembre 2027', texto: 'Tú, yo y un concierto más. Vete calentando la voz.', baile: 'perreo', musica: 'dellafuente' },
 };
 
