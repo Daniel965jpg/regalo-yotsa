@@ -471,7 +471,7 @@ const VIEWS = {
       audio.unlock();
       state.started = true; save();
       // A medias, sigue por donde iba; con todo visto, vuelve a empezar por el primer capítulo abierto
-      const next = ruta.find((l) => !isDone(l.id));
+      const next = main.find((l) => !isDone(l.id)); // también los que acaban de llegar
       if (next) go(next.id); else if (state.cierre < 1) go('weiki', { ticket: true }); else go(state.cierre < 3 ? TABS[state.cierre - 1][0] : ruta[0].id);
     });
   },
@@ -628,7 +628,7 @@ const VIEWS = {
 /* ---------- Navegación ---------- */
 function drawNav() {
   const first = ruta.find((l) => !isDone(l.id));
-  const items = LEVELS.filter((l) => (l.lockedByDefault ? coreDone() && state.cierre > 1 : isDone(l.id) || l === first || (l.extra && coreDone())))
+  const items = LEVELS.filter((l) => (l.lockedByDefault ? coreDone() && state.cierre > 1 : isDone(l.id) || l === first || l.extra))
     .map((l) => ({ id: l.id, t: l.lockedByDefault ? '?' : l.num, name: l.lockedByDefault ? 'Capítulo secreto, en camino' : `Capítulo ${l.num}` }));
   if (coreDone()) TABS.slice(0, state.cierre).forEach(([id, t]) => items.push({ id, t }));
   const show = state.started && screen.id !== 'intro' && items.length > 1;

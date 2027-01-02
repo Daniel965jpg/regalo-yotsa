@@ -15,7 +15,7 @@ export const INTRO = {
 // Regalos que aún no han llegado. Con true el capítulo está cerrado del todo: sale como «?» y no se abre de ninguna manera
 // (ni con su clave, ni con progreso guardado, ni con ?recuerdo=completo).
 // Cuando llegue un regalo, pon el suyo en false y vuelve a publicar: entonces ese capítulo ya pedirá su palabra clave.
-const EN_CAMINO = { verde: true, ferro: true, '8belial': true };
+const EN_CAMINO = { verde: false, ferro: true, '8belial': true };
 /** Lo único que se ve de un capítulo cerrado. */
 export const SECRETO = { rotulo: 'Capítulo secreto', titulo: 'En camino', pista: 'Este regalo todavía está viajando hacia ti. Aquí no hay clave que valga: cuando llegue, te aviso.' };
 
@@ -31,7 +31,7 @@ export const LEVELS = [
   },
   {
     id: 'otono', num: '2', codigo: 'Otoño', acento: '#F0A04B', baile: 3,
-    titulo: 'Huele a\nhojas secas', pista: 'El capítulo 1 viene de camino, así que empezamos por el 2. La palabra clave está en su tarjeta: es una estación.',
+    titulo: 'Huele a\nhojas secas', pista: 'Segundo capítulo. La palabra clave está en su tarjeta: es una estación.',
     antes: 'Cierra los ojos un segundo… Respira. ¿Lo hueles?',
     aroma: {
       musica: 'perfumes',
