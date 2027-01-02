@@ -21,7 +21,7 @@ export const SECRETO = { rotulo: 'Capítulo secreto', titulo: 'En camino', pista
 
 export const LEVELS = [
   {
-    id: 'verde', num: '1', extra: true, codigo: 'Verde', acento: '#8BE04E', baile: 1, lockedByDefault: EN_CAMINO.verde,
+    id: 'verde', num: '1', extra: true, codigo: 'AliExpress', acento: '#8BE04E', baile: 1, lockedByDefault: EN_CAMINO.verde,
     titulo: 'Algo quiere\nconectarse', pista: 'Primer capítulo. Busca la tarjeta de este regalo: ahí está la palabra clave. Escríbela aquí.',
     radar: 'Buscando\nseñal…',
     // Fase 1 (misterio): solo la silueta. Fase 2, al pulsar: se ilumina y aparecen titulo y texto
